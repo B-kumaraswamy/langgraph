@@ -1,0 +1,15 @@
+langchain
+langgraph
+langchain-core 
+langchain-community 
+ipykernel
+langchain-openai
+langchain-groq 
+pydantic
+arxiv
+wikipedia
+langchain-tavily
+python-dotenv
+langgraph-cli[inmem]
+langchain-text-splitters
+faiss-cpu

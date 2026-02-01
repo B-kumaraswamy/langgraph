@@ -1,0 +1,8 @@
+{
+    "dependencies" : ["."],
+    "graphs" : {
+        "open_ai_agent" : "./open_ai_agent.py:agent"
+    },
+    "env" : "../.env"
+
+}
